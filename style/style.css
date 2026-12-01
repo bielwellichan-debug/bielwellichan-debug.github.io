@@ -2,6 +2,7 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Redaction+20:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
+@import url('https://fonts.googleapis.com/css2?family=Allison&family=Bebas+Neue&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Redaction+20:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 
 * {
@@ -63,6 +64,8 @@ pre {
     padding: 30px 0;
 }
 
+
+
 .cabecalho h1 {
     color: rgb(228, 161, 89);
 }
@@ -70,10 +73,11 @@ pre {
 .etiqueta {
     margin-bottom: 5px;
     color: #00d34a;
-    font-size: 20px;
+    font-size: 100px;
     font-weight: bold;
     letter-spacing: 2px;
-    margin-left: 442px;
+    margin-left: 380px;
+    font-family: 'Allison';
 }
 
 .subtitulo {

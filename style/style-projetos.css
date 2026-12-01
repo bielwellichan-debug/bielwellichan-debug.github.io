@@ -17,6 +17,12 @@
 
     border: 1px solid #cdb5e1;
     border-radius: 8px;
+    transition: 0.5s;
+}
+
+.projeto-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(20, 45, 70, 0.08);
 }
 
 .codigo {
