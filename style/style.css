@@ -12,7 +12,7 @@
 body {
     margin: 0;
 
-    background-color: #f4f7fB;
+    background-color: #edf0f5;
     color: #1f3037;
 
     font-family: 'Montserrat';
@@ -27,9 +27,9 @@ h3 {
 }
 
 h1 {
-    margin-left: 285px;
+    margin-left: 180px;
     margin-right: auto;
-    font-size: 70px;
+    font-size: 67px;
     margin-bottom: 10px;
     font-family: 'Lobster Two';
 }
@@ -59,7 +59,7 @@ pre {
 
 .cabecalho {
     background-color: rgb(90, 6, 159);
-    color: rgb(213, 162, 91);
+    color: rgb(245, 197, 75);
 
     padding: 30px 0;
 }
@@ -67,7 +67,7 @@ pre {
 
 
 .cabecalho h1 {
-    color: rgb(228, 161, 89);
+    color: rgb(236, 173, 107);
 }
 
 .etiqueta {
@@ -76,7 +76,7 @@ pre {
     font-size: 100px;
     font-weight: bold;
     letter-spacing: 2px;
-    margin-left: 380px;
+    margin-left: 393px;
     font-family: 'Allison';
 }
 
