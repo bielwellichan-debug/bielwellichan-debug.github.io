@@ -1,13 +1,13 @@
-.formulario{
+.formulario {
     padding: 25px;
-    
+
     background-color: #f8fafc;
 
     border: 1px solid #cbd5e1;
     border-radius: 8px;
 }
 
-.formulario fieldset{
+.formulario fieldset {
     margin-bottom: 20px;
     padding: 20px;
 
@@ -15,19 +15,19 @@
     border-radius: 6px;
 }
 
-.formulario legend{
+.formulario legend {
     padding: 0 8px;
 
-    color: #123a63;
+    color: rgb(75, 2, 134);
 
     font-weight: bold;
 }
 
-.campo-formulario{
+.campo-formulario {
     margin-bottom: 16px;
 }
 
-.campo-formulario label{
+.campo-formulario label {
     display: block;
 
     margin-bottom: 5px;
@@ -35,7 +35,9 @@
     font-weight: bold;
 }
 
-.campo-formulario input, .campo-formulario select, .campo-formulario textarea{
+.campo-formulario input,
+.campo-formulario select,
+.campo-formulario textarea {
     width: 100%;
 
     padding: 10px;
@@ -44,21 +46,39 @@
     border-radius: 4px;
 }
 
-.campo-formulario input[type="color"]{
+.campo-formulario input[type="color"] {
     width: 80px;
     height: 45px;
 }
 
-.campo-formulario input[type="range"]{
+.campo-formulario input[type="range"] {
     width: 250px;
 }
 
-.acoes-formulario button{
+.acoes-formulario button {
     padding: 10px 18px;
 
-    background-color: #123a63;
+    background-color: rgb(75, 2, 134);
     color: white;
 
     border: 0;
     border-radius: 5px;
+}
+
+.enviar {
+    transition: 0.5s;
+}
+
+.enviar:hover {
+    transform: translateY(-5px);
+    background-color: #00d34a;
+}
+
+.limpar {
+    transition: 0.5s;
+}
+
+.limpar:hover {
+    transform: translateY(-5px);
+    background-color: #00d34a;
 }

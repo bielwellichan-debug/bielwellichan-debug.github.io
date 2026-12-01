@@ -1,81 +1,97 @@
-*{
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Redaction+20:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Redaction+20:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+* {
     box-sizing: border-box;
 }
 
-body{
+body {
     margin: 0;
 
     background-color: #f4f7fB;
     color: #1f3037;
 
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: 'Montserrat';
     font-size: 16px;
     line-height: 1.6;
 }
 
-h1, h2, h3{
-    color: #123a63;
+h1,
+h2,
+h3 {
+    color: rgb(75, 2, 134);
 }
 
-h1{
-    font-size: 38px;
+h1 {
+    margin-left: 285px;
+    margin-right: auto;
+    font-size: 70px;
     margin-bottom: 10px;
+    font-family: 'Lobster Two';
 }
 
-h2{
+h2 {
     font-size: 26px;
 }
 
-h3{
+h3 {
     font-size: 20px;
 }
 
-a{
+a {
     color: #1d4ed8;
 }
 
-code, pre{
+code,
+pre {
     font-family: Consolas, "Courier New", monospace;
 }
 
-.container{
+.container {
     width: 90%;
     max-width: 1000px;
     margin: 0 auto;
 }
 
-.cabecalho{
-    background-color: #187485;
+.cabecalho {
+    background-color: rgb(90, 6, 159);
     color: rgb(213, 162, 91);
 
     padding: 30px 0;
 }
 
-.cabecalho h1{
+.cabecalho h1 {
     color: rgb(228, 161, 89);
 }
 
-.etiqueta{
+.etiqueta {
     margin-bottom: 5px;
-    color: #93c5fd;
-    font-size: 13px;
+    color: #00d34a;
+    font-size: 20px;
     font-weight: bold;
     letter-spacing: 2px;
+    margin-left: 442px;
 }
 
-.subtitulo{
+.subtitulo {
     max-width: 700px;
+    margin-left: 295px;
+    margin-right: auto;
 }
 
 
-.menu-lista{
+.menu-lista {
     margin: 20px 0 0;
     padding: 0;
+    margin-left: 314px;
 
     list-style: none;
 }
 
-.menu-lista li{
+.menu-lista li {
     display: inline-block;
 
     margin-right: 8px;
@@ -94,41 +110,52 @@ code, pre{
     border-radius: 5px;
 
     text-decoration: none;
+    transition: 0.5s;
 }
 
-.secao{
+.menu-link:hover {
+    transform: translateY(-5px);
+    background-color: #00d34a
+}
+
+.secao {
     padding: 72px;
 }
 
-.titulo-secao{
+.titulo-secao {
     margin-bottom: 32px;
     padding-left: 12px;
 
-    border-left: 5px solid #2563eb;
+    border-left: 5px solid #00d34a;
     border-radius: 5px;
 }
 
-.grade-cards{
+.grade-cards {
     display: grid;
     gap: 24px;
 }
 
-.card{
+.card {
     padding: 24px;
     background-color: #fff;
     border: 1px solid #d8e08e;
     border-radius: 10px;
     box-shadow: 0 10px 30px rgba(20, 45, 70, 0.08);
+    transition: 0.75s;
 }
 
-.lista-tecnologias{
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.lista-tecnologias {
     gap: 12px;
     list-style: none;
     padding: 0;
     margin: 0;
 }
 
-.lista-tecnologias li{
+.lista-tecnologias li {
     padding: 10px 14px;
     background-color: #fff;
     display: inline-block;
@@ -136,19 +163,104 @@ code, pre{
     border-radius: 55px;
 }
 
-.rodape{
+.canva {
+    transition: 0.5s;
+}
+
+.canva:hover {
+    transform: translateY(-5px);
+}
+
+.claude {
+    transition: 0.5s;
+}
+
+.claude:hover {
+    transform: translateY(-5px);
+}
+
+.word {
+    transition: 0.5s;
+}
+
+.word:hover {
+    transform: translateY(-5px);
+}
+
+.html {
+    transition: 0.5s;
+}
+
+.html:hover {
+    transform: translateY(-5px);
+}
+
+.css {
+    transition: 0.5s;
+}
+
+.css:hover {
+    transform: translateY(-5px);
+}
+
+.eclipse {
+    transition: 0.5s;
+}
+
+.eclipse:hover {
+    transform: translateY(-5px);
+}
+
+.git {
+    transition: 0.5s;
+}
+
+.git:hover {
+    transform: translateY(-5px);
+}
+
+.mysql {
+    transition: 0.5s;
+}
+
+.mysql:hover {
+    transform: translateY(-5px);
+}
+
+.github {
+    transition: 0.5s;
+}
+
+.github:hover {
+    transform: translateY(-5px);
+}
+
+.rodape {
     margin-top: 40px;
     padding: 25px;
-    background-color:rgba(195, 185, 187, 0.466);
+    background-color: rgba(195, 185, 187, 0.466);
     text-align: center;
 
     text-decoration: center;
 }
 
-.rodape address{
+.rodape address {
     font-style: normal;
 }
 
-.rodape a{
+.rodape a {
     text-decoration: none;
+    transition: 0.5s;
+}
+
+.rodape a:hover {
+    color: rgb(90, 6, 159);
+}
+
+.autor {
+    transition: 0.5s;
+}
+
+.autor:hover {
+    color: rgb(90, 6, 159);
 }

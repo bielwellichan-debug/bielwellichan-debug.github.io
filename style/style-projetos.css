@@ -1,14 +1,15 @@
-.secao{
+.secao {
     margin: 25px 0;
     padding: 24px;
-    
+
     background-color: white;
 
     border: 1px solid #dbe2ea;
     border-radius: 8px;
 }
 
-.projeto-card{
+
+.projeto-card {
     margin-bottom: 18px;
     padding: 20px;
 
@@ -18,7 +19,7 @@
     border-radius: 8px;
 }
 
-.codigo{
+.codigo {
     overflow-x: auto;
 
     padding: 15px;
